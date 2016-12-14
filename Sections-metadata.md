@@ -1,1 +1,1 @@
-TODO
+TODO (spec base: https://github.com/peritext/peritext/blob/master/specification/sections/metadata-syntax.md)
