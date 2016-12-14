@@ -4,4 +4,4 @@ Peritext is a javascript/node library aimed at facilitating the making of media-
 
 ***
 
-This documentation presents the library and documents how to write documents with it.
+This documentation presents the library and explains how to write documents with it, or develop software to write documents with it.
