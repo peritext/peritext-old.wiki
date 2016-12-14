@@ -41,7 +41,7 @@ Here is how peritext markdown interprets the ``.md``files present in a section f
 
 ## Section's metadata, resources and contextualizers are written in peritext BibTeX files
 
-BibTeX is a language developed for the LaTeX project in order to describe bibliographic resources. It is lightweight and easily learnable, and outputed by most of the bibliography-management systems. Therefore Peritext uses BibTeX as the format to describe the resources of a document, but also extends it to other means, as a generic way to express all the documents' information which does not deal directly with contents.
+BibTeX is a language developed for the LaTeX project in order to describe bibliographic resources. It is lightweight and easily learnable, and outputed by most of the bibliography-management systems. Therefore Peritext uses BibTeX as the format to describe the resources of a document, but also extends it to other means, as a generic way to express all the documents' information which does not deal directly with the document's narrative.
 
 In peritext BibTeX objects can describe several categories of objects :
 
