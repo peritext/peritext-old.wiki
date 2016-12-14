@@ -25,11 +25,11 @@ Content folders *must* contain two types of files :
 * ``.md`` files, which feature markdown content
 * ``.bib`` files, which feature pseudo-BibTeX content
 
-## Contents are written in peritext Markdown files
+## Section's narrative is written in peritext Markdown files
 
-Markdown is a flexible format for describing html-like contents with a lightweight syntax that makes contents readable without interpretation.
+Markdown is a flexible format for describing html-like narratives with a lightweight syntax that makes them readable without interpretation.
 
-Peritext uses most of the basic specification of markdown, except it modifies the interpretation of hyperlink notations (``[]()``) and image notations (``![]()``) for its specific purpose (more information later).
+Peritext uses most of the basic specification of markdown, except it modifies the interpretation of hyperlink notations (``[]()``) and image notations (``![]()``) for its specific purpose (see contextualization section - todo).
 
 Peritext section's contents are represented by one or several files in markdown format, ending with the ``.md``extension.
 
@@ -39,7 +39,7 @@ Here is how peritext markdown interprets the ``.md``files present in a section f
 1. **peritext looks up for a ``content.md``file which will be the entry point of contents.**
 1. **peritext resolve remaining .md files** (neither ``content.md``, nor already included through ``include``statements) by concatenating them in the alphabetic order of their file name
 
-## Not-contents information is written in peritext BibTeX files
+## Section's metadata, resources and contextualizers are written in peritext BibTeX files
 
 BibTeX is a language developed for the LaTeX project in order to describe bibliographic resources. It is lightweight and easily learnable, and outputed by most of the bibliography-management systems. Therefore Peritext uses BibTeX as the format to describe the resources of a document, but also extends it to other means, as a generic way to express all the documents' information which does not deal directly with contents.
 
