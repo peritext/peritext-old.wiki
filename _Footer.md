@@ -1,0 +1,1 @@
+Peritext library is licensed under [LGPL](https://raw.githubusercontent.com/peritext/peritext/master/LICENSE.LGPL)  and [CECCIL-C](https://raw.githubusercontent.com/peritext/peritext/master/LICENSE.CECILL-C) licenses.
