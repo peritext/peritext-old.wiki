@@ -1,0 +1,7 @@
+Welcome to the peritext wiki!
+
+Peritext is a javascript/node library aimed at facilitating the making of media-rich, data-driven and multimodal academic publication projects.
+
+***
+
+This documentation presents the library and documents how to write documents with it.
