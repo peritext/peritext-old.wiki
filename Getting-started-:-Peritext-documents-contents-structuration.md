@@ -84,6 +84,8 @@ Example of a BibTeX object reprenting a contextualizer:
 }
 ```
 
+A section's bib contents can be represented by a single ``.bib``file or by several (separating for instance, metadata, resources, and contextualizers descriptions in different files). It does not matters to peritext, as it concatenates them all.
+
 ## Contents ordering and sections hierarchization
 
 See metadata documentation (todo).
