@@ -38,7 +38,7 @@ Example of block contextualization:
 
 ### Note on media-related and URL resources : outside web should always be 2 clicks away
 
-**The "regular markdown's hacked" proposed by peritext-flavoured markdown induces that it is impossible to reference an image, a video, or even an external link in a Peritext document without having it referenced (and documented) as a resource elsewhere.** This is a strong and conscient design choice to enforce rigorous references encoding.
+**Peritext-flavoured markdown does not allow to reference an image, a video, or even an external link in a Peritext document without having it referenced (and documented) as a resource elsewhere.** This is a strong and conscient design choice to enforce rigorous references encoding.
 
 ## Inline contextualizers
 
