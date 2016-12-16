@@ -1,7 +1,7 @@
 ![Peritext document model in one image](https://raw.githubusercontent.com/robindemourat/peritext/master/specification/assets/peritext-document-model.png)
 
 
-The RCC model is a way to reason about digital scholarly argumentation through an homogen and still flexible document model.
+The RCC model is a way to reason about digital scholarly argumentation through an homogeneous and still flexible document model.
 
 The key idea or RCC model is to distinguish the resources, which deal with sources, data, ... used in an argumentative process, and their contextualization through figures,  citations, ...
 
