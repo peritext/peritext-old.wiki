@@ -262,7 +262,7 @@ Therefore Peritext allows for a very high quality of html semanticity while expo
 
 # Files inclusions
 
-Finally, peritext-flavoured language allows to manage writing strategies consisting in separating contents into several files, by proposing a syntax to include in a markdown file's contents the data of another one.
+Finally, peritext-flavoured markdown allows to manage writing strategies consisting in separating contents into several files, by proposing a syntax to include in a markdown file's contents the data of another one.
 
 This is done with the `${include}` syntax which reads as follows :
 
