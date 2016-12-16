@@ -40,11 +40,21 @@ Example of block contextualization:
 
 **Peritext-flavoured markdown does not allow to reference an image, a video, or even an external link in a Peritext document without having it referenced (and documented) as a resource elsewhere.** This is a strong and conscient design choice to enforce rigorous references encoding.
 
-## Inline contextualizers
+## Contextualizers
 
-The RCC model takes its full measure while integrating the notion of inline contextualizers, which allow to specify parameters within a contextualization (page number for a book contextualization, specific time boundaries for a timeline visualization, ...).
+By default, each contextualization can provide a default way to display a resource inside the narrative, which is inferred by the type of resources to be provided. For instance, a dataset resource will spontaneously be displayed as a table and a book resource as a bibliographic reference, if not specified otherwilse.
 
-There are several ways contextualizers can be described :
+But where the RCC model takes its full measure by integrating the notion of  contextualizers, which allow to specify how to contextualize a specific resource in a specific situation (page number for a book contextualization, specific time boundaries for a timeline visualization, ...).
+
+Contextualizer-related information will be specified by adding expressions within brackets ``{}`` after a contextualization :
+
+```
+As says [Victor Hugo](@hugo-miserables){/*contextualizer instruction*/} himself in the first edition of the work, this is not acceptable.
+
+![This figure shows the first cover of the book](@image-2){/*contextualizer instruction*/}
+```
+
+That said, let's dig into the different ways to precise how to contextualize a resource inside the narrative.
 
 ### Explicit reusable contextualizers in bib files
 
@@ -67,13 +77,19 @@ Example :
 }
 ```
 
+Specifying an explicit contextualizer will allow to apply it to one or several contextualizations along a narrative. Example of reuse of our ``@cooltimeline`` contextualizer:
+
+```
+As we can see in [the the timeline](@tabularData){@cooltimeline}, it is clear that they are right.
+```
+
 ### Contextualizers overload
 
-Explicitly named contextualizers can be *overloaded* on top of existing contextualizers (e.g. : pointing to a different timestamp in a video) - these are *one-shot* contextualizers built on the basis on a reusable contextualizer.
+Explicitly named contextualizers can be *overloaded* on top of existing contextualizers (example: pointing to a different timestamp in a video) - these are *one-shot* contextualizers built on the basis on a reusable contextualizer.
 
-Overloaded contextualizers are contextualizers created as modified copies of explicit contextualizers.
+Overloaded contextualizers are contextualizers created as modified copies of an explicit contextualizers.
 
-This syntax is particularly aimed at enabling authors to "travel" inside a resource through their text, through a series of contextualizers overload.These typically cover argumentations in which the author provides a "journey" through a resource's contextualization, such as a map, timeline or a book.
+This syntax is particularly aimed at enabling authors to present successive slightly different presentations of a resource along their text (in order to, for instance, show several periods of time or geographical zones covered by the resource), through a series of contextualizers overload. These typically cover argumentations in which the author provides a "journey" through a resource's contextualization, such as a map, timeline or a book.
 
 In this case, contextualizer's id is called, and then followed with overloading parameters.
 
@@ -95,7 +111,7 @@ Let's say we have the following ``.bib`` content :
 }
 ```
 
-Overloading this contextualizer could look like that in the ``content.md`` file :
+Overloading this contextualizer could look like that in a ``content.md`` file :
 
 ```
 As we can see in [the the timeline](@tabularData){@cooltimeline, endat="2012-15-02"}, it is clear that they are right.
@@ -119,7 +135,7 @@ The [twenty-first](@csv_file){@timeline, start="2000", end="2100"}) has gone bet
 
 ### Entirely implicit contextualizers
 
-When no contextualizer information is attached to a contextualization, an implicit contextualizer is instanciated :
+When no contextualizer information is attached to a contextualization, an implicit contextualizer can also instanciated :
 
 * its type is infered from the contextualized resource's type
 * it is populated with default values provided by the contextualizer's type (see below)
@@ -149,6 +165,8 @@ Contextualizers can be specified on-the-fly just after a contextualization asser
 On-the-fly contextualizers are un-named contextualizers that just attach some extra info to the default contextualization params.
 
 On-the-fly have **no explicit id** even if they are given one by Peritext engine. All the default params are applied if not specified otherwise.
+
+This is typically usefull for most used contextualizations, such as bibliographic references.
 
 Example of an on-the-fly contextualizer, specified inline in ``content.md`` just after the contextualization assertion : 
 
