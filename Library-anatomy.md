@@ -1,3 +1,5 @@
+> **This section is dedicated to advanced users aiming at making a programmatic use of Peritext library.**
+
 
 To allow an authoring process based on the RCC Model, Peritext library is a  set of modules whose core is centered on **converting the javascript representation of *flatfile-structured contents* to the javascript representation of a *RCC document*, and vice versa**.
 
