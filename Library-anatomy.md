@@ -7,7 +7,7 @@ Peritext set of modules handles conversions between several representations of a
 
 ![Peritext resource model in one image](https://raw.githubusercontent.com/robindemourat/peritext/master/specification/assets/peritext-modules.png)
 
-Each conversion step correspond to specific peritext modules. Let's present them quickly.
+Each conversion step correspond to specific peritext modules. Let's discover them quickly.
 
 ## (filesystem data<-->filesystem representation) Peritext connectors
 
