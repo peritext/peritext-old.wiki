@@ -1,14 +1,22 @@
-# Grounded on Markdown
+# The peritext-flavoured markdown
+
+Peritext is grounded on a popular language for writing html-like contents named `markdown`.
+
+Check out [John Gruber's specification](https://daringfireball.net/projects/markdown/) to know more about it.
 
 Peritext tends to be as simple and standard-compliant as possible by following the markdown standard specification.
 
 The following describes how markdown is extended to fit rigorous and media-rich scholarly composition practices.
 
-# The Resources-Contextualizer-Contextualization model
+# Writing contextualizations
 
-[See the Peritext Resource-Contextualizer-Contextualization (RCC) model doc](https://github.com/robindemourat/peritext/tree/master/specification/sections/doc-rcc_model.md)
+Peritext's documentary specificity lies in the distinction it makes between resources used in a document and the ways to present them in the contents. This is called the **Resource-Contextualizer-Contextualization model*.
 
-# How is markdown modified
+If you are not familiar with that aspect of Peritext please check the [wiki section about RCC model](https://github.com/peritext/peritext/wiki/RCC-model-explained) before going further.
+
+In a peritext document, writers include **contextualizations** representing the binding between a resource and a specific way to contextualize it. Contextualizations are expressed using existing features of the regular markdown language made available by the fact that they are not relevant anymore inside the RCC model (namely, hyperlink syntax and image syntax).
+
+## Inline and block contextualizations
 
 Hyperlinks statements (e.g. ``[link](http://example.com)``) are used to specify ``inline`` contextualizations (e.g. ``[contextualization](@resource)``).
 
@@ -16,17 +24,15 @@ Image statements (e.g. ``![My image](http://example.com/image.jpg)``) are used t
 
 ### Note on media-related and URL resources : outside web should always be 2 clicks away
 
-**It should be impossible to reference an image, a video, or even an external link in a Peritext document without having it referenced (and documented) as a resource.**
-
-The only way to point to these kinds of contents in peritext is to use resources descriptions as "middlewares".
+**The "regular markdown's hacked" proposed by peritext-flavoured markdown induces that it is impossible to reference an image, a video, or even an external link in a Peritext document without having it referenced (and documented) as a resource elsewhere.** This is a strong and conscient design choice to enforce rigorous references encoding.
 
 # Smart contextualization
 
 Another goal of Peritext is to infer as much *implicit semanticity* as it can from the input markdown content. 
 
-This is done first through html outputs and microformats. They must be used as much as possible (when we know a piece of content must be a person, its html representation must be systematically enrichied with http://schema.org/Person microformat).
+This is done first through html outputs and microformats : when we know a piece of content must be a person (for instance, if it refers to the author of a reference or a person glossary entry), its html representation is systematically enrichied with [person-related microformat](http://schema.org/Person microformat).
 
-Concerning Academic publishing, one of the most important practices of scholarly composition is also quotation and citation practices. In this sense, Peritext should be smart about quotes and blockquotes directly followed by bibliographic resources contextualizations.
+Concerning Academic publishing, one of the most important practices of scholarly composition is also quotation and citation practices. In this sense, Peritext tries to be smart about quotes and blockquotes directly followed by bibliographic resources contextualizations.
 
 Examples :
 
@@ -37,7 +43,7 @@ When Martin writes ["it should not be done"](@martin_change_2002){pages="12-13"}
 
 ```
 
-Should translate to :
+Will translate to :
 
 ```
 When Martin writes <q>it should not be done</q><cite>(Martin, 2012, pp. 12-13)</cite>
@@ -51,13 +57,15 @@ This peritext assertion :
 
 ```
 
-Should translate to :
+Will translate to :
 
 ```
 <blockquote class="short-quote" author="David Berry" quote-id="berry_understanding_2012" quote-pages="12">
 digital must be unpacked
 </blockquote>
 ```
+
+Therefore Peritext allows for a very high quality of html semanticity while exposing to users a very light syntax to write their narratives.
 
 # Files inclusions
 
